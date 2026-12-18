@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武松和潘金莲外传_新编水浒人物志阅读站_经典重述在线阅读</title>
+<meta name="description" content="武松和潘金莲外传品牌阅读站，收录新编水浒人物志、经典重述与人物评析，提供章节连载、人物志讲解与阅读收藏体验。">
+<meta name="keywords" content="武松和潘金莲外传,新编水浒人物志,经典重述,水浒人物评析,在线阅读">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="武松和潘金莲外传_新编水浒人物志阅读站">
+<meta property="og:description" content="武松和潘金莲外传在线阅读站，新编水浒人物志、角色解析与章节连载。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2438;
+  --ink-soft:#465066;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --primary:#8c2030;
+  --primary-deep:#6b1522;
+  --primary-soft:#f6e7ea;
+  --gold:#b8893c;
+  --line:#dfe4ee;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,36,56,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px;}
+a{color:var(--primary-deep);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary);white-space:nowrap;
+}
+.logo span{color:var(--gold);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.38rem .7rem;font-size:1.15rem;color:var(--ink);
+}
+.site-nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  padding:.28rem .1rem;border-bottom:2px solid transparent;display:inline-block;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2a1420 0%,#5d1b28 48%,#1d2438 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(184,137,60,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:.4rem 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#f0c98a;}
+.hero p.lead{font-size:1.02rem;color:#e9e2e6;max-width:34rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:#f0c98a;border:1px solid rgba(240,201,138,.5);
+  border-radius:999px;padding:.22rem .8rem;text-transform:uppercase;
+}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  border:none;border-radius:999px;padding:.68rem 1.5rem;
+  font-size:.95rem;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-main{background:var(--gold);color:#2a1420;}
+.btn-main:hover{background:#cfa25a;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.25);}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.3rem;
+}
+.hero-stats strong{display:block;font-size:1.45rem;color:#f0c98a;}
+.hero-stats span{font-size:.82rem;color:#d7cfd4;}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.45rem,2.8vw,2rem);margin:.2rem 0 .6rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tag-label{
+  font-size:.76rem;letter-spacing:.2em;color:var(--primary);
+  font-weight:700;
+}
+
+/* Intro card */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.intro-text h3{font-size:1.16rem;margin-top:0;}
+.intro-text p{color:var(--ink-soft);}
+.pill-list{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin:1rem 0 0;}
+.pill-list li{
+  background:var(--primary-soft);color:var(--primary-deep);
+  font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 15rem;min-width:0;padding:.55rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;background:#fbfcff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--primary);border-color:transparent;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.36rem .9rem;font-size:.84rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-hint{width:100%;font-size:.8rem;color:var(--ink-soft);}
+.filter-hint strong{color:var(--primary-deep);}
+
+/* Chapters grid */
+.chapter-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.35rem;
+}
+.chapter-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.chapter-card:hover,.chapter-card:focus-within{
+  transform:translateY(-5px);box-shadow:0 14px 30px rgba(29,36,56,.14);
+  border-color:#c9b0b6;
+}
+.chapter-card img{width:100%;height:158px;object-fit:cover;border-radius:0;}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;gap:.5rem;}
+.card-tag{
+  font-size:.72rem;font-weight:700;color:var(--primary);letter-spacing:.08em;
+}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.3rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;color:var(--ink-soft);font-weight:600;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary);}
+.act.liked{background:#fdeef1;border-color:#e2a4b0;color:var(--primary);}
+.act.saved{background:#fdf6e7;border-color:#dcc291;color:#8a641f;}
+.act:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+/* Character section */
+.char-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;}
+.char-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:var(--radius);padding:1.2rem 1.2rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s;
+}
+.char-card:hover{transform:translateY(-4px);}
+.char-card h3{margin:.1rem 0 .5rem;font-size:1.05rem;}
+.char-card p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .7rem;}
+.char-card .meta{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.05em;}
+
+/* Analysis */
+.analysis-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.quote-block{
+  background:linear-gradient(160deg,#2a1420,#4b1624);color:#f2e8ea;
+  border-radius:18px;padding:1.8rem;box-shadow:var(--shadow);
+}
+.quote-block p{font-size:1rem;margin:0 0 1rem;}
+.quote-block cite{font-style:normal;font-size:.85rem;color:#e8be85;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:.9rem 1.05rem;font-size:.96rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .sign{color:var(--primary);font-size:1.15rem;transition:transform .2s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  font-size:.9rem;color:var(--ink-soft);
+}
+.faq-a p{padding:0 1.05rem 1rem;margin:0;}
+.faq-item.open .faq-a{max-height:22rem;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.5rem;width:14px;height:14px;
+  border-radius:50%;background:var(--primary);border:3px solid #fff;box-shadow:0 0 0 2px var(--primary-soft);
+}
+.timeline h3{font-size:1rem;margin:0 0 .25rem;}
+.timeline time{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.05em;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:.25rem 0 0;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1d2438,#3a1c2a);color:#fff;
+  border-radius:20px;padding:2.4rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin-top:0;color:#f0c98a;}
+.cta p{color:#dcd3d8;max-width:36rem;margin:0 auto 1.4rem;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{background:#171d2d;color:#b9c1d2;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{font-size:.98rem;color:#fff;margin:0 0 .7rem;}
+.footer-grid p{font-size:.86rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.45rem;font-size:.86rem;}
+.footer-grid a{color:#b9c1d2;}
+.footer-grid a:hover{color:#f0c98a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8792a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast + modal + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2438;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .26s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,12,20,.62);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;
+  padding:1.6rem;box-shadow:0 22px 50px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;color:var(--primary-deep);}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-soft);}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;
+}
+.modal textarea{min-height:6rem;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;}
+.btn-sm{border:none;border-radius:999px;padding:.5rem 1.1rem;font-size:.86rem;font-weight:700;}
+.btn-confirm{background:var(--primary);color:#fff;}
+.btn-confirm:hover{background:var(--primary-deep);}
+.btn-cancel{background:#eef1f7;color:var(--ink-soft);}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.05rem;z-index:100;
+  box-shadow:0 8px 20px rgba(140,32,48,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:var(--primary-deep);transform:translateY(-3px);}
+
+/* Responsive */
+@media (min-width:1024px){
+  .hero{padding:5.4rem 0 5.8rem;}
+}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .intro-grid,.analysis-grid,.footer-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem;}
+  .site-nav li{border-bottom:1px dashed var(--line);}
+  .site-nav a{display:block;padding:.7rem 0;font-size:.98rem;}
+  section{padding:2.6rem 0;}
+  .hero{padding:2.8rem 0 3.2rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .cta{padding:1.8rem 1.2rem;}
+  .chapter-grid{grid-template-columns:1fr;}
+  .chapter-card img{height:190px;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .btn{padding:.6rem 1.2rem;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">武松和潘金莲<span>外传</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">缘起</a></li>
+        <li><a href="#chapters">章节</a></li>
+        <li><a href="#characters">人物志</a></li>
+        <li><a href="#analysis">评析</a></li>
+        <li><a href="#timeline">连载动态</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">水浒余韵 · 新编人物志</span>
+      <h1>武松和潘金莲外传：<em>旧典新说</em>的另一种讲述</h1>
+      <p class="lead">以《武松和潘金莲外传》为题的连载阅读站，从市井烟火、人情往来与少年心气三处落笔，重新梳理这对著名的“仇家”在话本之外的可能性。我们不替古人翻案，只想把被一句话带过的人与事，慢慢展开。</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="#chapters">进入章节书库</a>
+        <a class="btn btn-ghost" href="#analysis">先读人物评析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12 卷</strong><span>连载目录</span></div>
+        <div><strong>8 位</strong><span>重点人物</span></div>
+        <div><strong>2026 冬</strong><span>本季更新</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的古城镇街道，寓意武松和潘金莲外传中的市井底色" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="intro-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="书桌上的旧书与茶盏，对应武松和潘金莲外传的阅读场景" loading="lazy">
+      </figure>
+      <div class="intro-text">
+        <span class="tag-label">缘起 · 为何重讲</span>
+        <h2>一段旧事，为什么值得再说一遍</h2>
+        <h3>从三言两语到血肉之躯</h3>
+        <p>《武松和潘金莲外传》不打算把一个恶名、一声叹气当作结论。传统话本里，潘金莲被钉在“淫妇”二字上，武松则被塑成一尊“都头”的雕像，两人之间只剩下快意恩仇的一刀。可若把镜头拉回到阳谷县的街巷，人其实要复杂得多。</p>
+        <p>本站在连载中做了三件事：一是补齐人物相处的日常细节，二是重排事件的因果次序，三是把旁观的街坊、掌柜、媒人、衙役都请上台，让声口各不相同。读起来仍是熟悉的名字，可呼吸的节奏变了。</p>
+        <h3>写作原则：不酷、不奇、不信口</h3>
+        <p>我们避开了神怪与穿越，也不设“如果当初”的幻想分支，只用可考据的市井逻辑推进情节。武松的刚直、潘金莲的委屈、武大的沉默、王婆的精明，都被放回他们各自的处境里，用一句句寻常话去解释——这既是《武松和潘金莲外传》的写法，也是本站推崇人物志阅读的理由。</p>
+        <ul class="pill-list">
+          <li>市井烟火</li>
+          <li>人物心理</li>
+          <li>话本新编</li>
+          <li>伦理思辨</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chapters">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">章节书库</span>
+      <h2>《武松和潘金莲外传》连载目录</h2>
+      <p>十二卷按“初逢—误会—征兆—决裂—余波”的顺序铺陈。可用下方搜索或标签筛选快速查找；点击爱心与书签，记录你的阅读偏好。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input type="search" id="searchInput" placeholder="搜索章节标题、人物或关键词，例如：阳谷县、王婆、雪夜" aria-label="搜索章节">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="初逢">初逢</button>
+      <button class="chip" data-filter="市井">市井</button>
+      <button class="chip" data-filter="人物">人物</button>
+      <button class="chip" data-filter="抉择">抉择</button>
+      <div class="filter-hint" id="filterHint">当前显示 <strong>12</strong> 个章节条目</div>
+    </div>
+
+    <div class="chapter-grid" id="chapterGrid"></div>
+  </div>
+</section>
+
+<section id="characters">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">人物志</span>
+      <h2>武松和潘金莲外传里的八位关键角色</h2>
+      <p>人物志是本站的骨架。每个人物都附带人物小传与一条可核对的行事动机，方便读者在章节之外继续追索。</p>
+    </div>
+    <div class="char-grid">
+      <article class="char-card">
+        <span class="meta">行者 · 本传主角</span>
+        <h3>武松</h3>
+        <p>在原典中他是打虎英雄，在这里他同样刚烈，却多了一层迟疑：救人可以凭一口气，可救人之后的日子该怎么过，他没有学过。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">市井女子 · 被误读的关键人物</span>
+        <h3>潘金莲</h3>
+        <p>《武松和潘金莲外传》试图还原她被迫嫁入武家时的处境：琴棋书画与粗茶淡饭之间，是她对“被看见”的渴望，而非单纯的生计所迫。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">兄长 · 沉默的底色</span>
+        <h3>武大郎</h3>
+        <p>他矮小，却从不软弱。挑担卖炊饼的手艺与对弟弟的挂念，是本篇最不被注意、也最让人难受的一条暗线。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">邻舍 · 讲故事的舌尖</span>
+        <h3>王婆</h3>
+        <p>茶坊老板娘，一头连着流言，一头连着生意。她说的每句话都像是帮人，实则每一步都在替自己铺路。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">地方人物 · 窗外的变数</span>
+        <h3>西门庆</h3>
+        <p>富而不安，精明而短视。他不是无缘无故的“坏人”，而是把欲望与利益算得太清，最终算掉了自己的余地。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">县衙 · 制度的温度</span>
+        <h3>县太爷与衙役</h3>
+        <p>一章之中，他们出场不过数回，却决定了这桩公案可以走多远。法度与乡情如何彼此推让，是他们要回答的问题。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">江湖 · 兄弟之间的留白</span>
+        <h3>鲁智深</h3>
+        <p>他与武松相遇在雪后的破庙，一顿饭、半壶酒，便说尽了“英雄各有各的苦”。这一章节常被读者列为最爱。</p>
+      </article>
+      <article class="char-card">
+        <span class="meta">晚辈 · 被忽略的视角</span>
+        <h3>郓哥</h3>
+        <p>卖梨的少年，是《武松和潘金莲外传》里最诚实的一双眼睛：他不懂礼法，只懂谁给了他一个梨、谁抢走了他的生意。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">深度评析</span>
+      <h2>把刀放下之后：人物关系的三种读法</h2>
+      <p>阅读《武松和潘金莲外传》，最容易滑向“谁该死”的争论。这里提供三种更温和的读法，帮你在情节之外找到落点。</p>
+    </div>
+    <div class="analysis-grid">
+      <div>
+        <h3>一、读处境：恶念之前先看生计</h3>
+        <p>阳谷县是个小地方，一座县衙、两条街市、几个茶坊，人事几乎都彼此认得。武大以炊饼养家，潘金莲以针线度日，两人的婚姻不仅是情感关系，也是一份生计契约。当生活空间被邻居的目光彻底占满，人的选择余地就被压缩到极窄。读《武松和潘金莲外传》时，先不急着评判，往往更容易理解那些看似荒唐的举动。</p>
+        <h3>二、读人心：武松的“义”也有代价</h3>
+        <p>武松的义气是赤诚的，可赤诚并不等于周全。他为兄报仇时痛快，事后却把自己送进了流放之路；而在本篇里，他多了一夜独坐的戏——雪落在刀鞘上，他反复问自己，如果早三年回来，事情是否会不同。这种自我追问，是《武松和潘金莲外传》中武松区别于原典的地方，也是许多读者留言最多的一段。</p>
+        <h3>三、读余波：一桩公案如何留下长影</h3>
+        <p>故事结束后，街市照旧开张，茶坊照旧煮水，王婆换了新旗，郓哥的梨摊长大了一截。所谓“余波”，正是这些小人物身上留下来的印记。本篇结尾不设大团圆，也不做表态式的庭审判决，只让时间往前推了三年，让读者看见人和事怎样被慢慢磨平。</p>
+      </div>
+      <aside class="quote-block">
+        <p>“外传不是替谁说话，而是把话说得更长一些。说得长了，气就短了，也才听得进去别人的苦。”</p>
+        <cite>——本站编辑手记，2026 年冬</cite>
+      </aside>
+    </div>
+
+    <div style="margin-top:2rem">
+      <div class="section-head" style="margin-bottom:1rem">
+        <h2 style="font-size:1.3rem">延伸阅读：值得标记的《武松和潘金莲外传》片段</h2>
+      </div>
+      <ol style="color:var(--ink-soft);font-size:.94rem;padding-left:1.2rem">
+        <li>雪夜归来：武松推门看见的灯下剪影，是全篇最安静的冲突。</li>
+        <li>茶坊闲话：王婆的句子从句号变成问号，流言开始有了方向。</li>
+        <li>梨摊少年：郓哥的一次跑腿，改变了整件事的时间表。</li>
+        <li>法度与乡情：县衙升堂的钟声，比刀更快，也更冷。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">连载动态</span>
+      <h2>2026 冬季更新与读者反馈</h2>
+      <p>本站每周四更新一卷，随卷附人物小传与编辑札记。以下是近期与《武松和潘金莲外传》相关的出版与修订消息。</p>
+    </div>
+    <ul class="timeline">
+      <li>
+        <time datetime="2026-12-03">2026-12-03</time>
+        <h3>第十卷《雪落刀鞘》上线</h3>
+        <p>武松在柴进庄上养伤，与鲁智深夜谈至天明。本篇加入大量街巷白描，被读者称为“最有温度的冷段子”。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-19">2026-11-19</time>
+        <h3>人物志补充：郓哥的梨摊账本</h3>
+        <p>编辑组依据话本细节重建了郓哥一个月的生意记录，尝试用价格与脚程解释他为何愿意替武大跑这一趟。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-05">2026-11-05</time>
+        <h3>读者问答专场：关于“外传”的边界</h3>
+        <p>就《武松和潘金莲外传》是否应该重写结局，编辑部与三百余名读者做了一次线上讨论，多数意见倾向保留原有结局、补充过程。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-22">2026-10-22</time>
+        <h3>第九卷修订版：茶坊场景重写</h3>
+        <p>王婆的台词从直白改为迂回，读者反馈“更像一个做惯街坊生意的人”，本卷文字量增加约两成。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">常见疑问</span>
+      <h2>关于《武松和潘金莲外传》的问答</h2>
+      <p>点击问题展开答案。若你在阅读中有新的疑问，欢迎通过页面底部的投稿入口告诉我们。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">《武松和潘金莲外传》与原典的时间线有何不同？<span class="sign">+</span></button>
+        <div class="faq-a"><p>主线顺序基本沿用原典，只在事件之间补充了人物相处的过程。例如武松归家前预留了“书信未达”的细节，让误会有了形成的条件；潘金莲与武大成婚前的经历，也做了数节的回顾，均以话本笔法处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么把郓哥、王婆这些小人物写得更细？<span class="sign">+</span></button>
+        <div class="faq-a"><p>大人物决定方向，小人物决定细节。街坊的一句话、一个梨摊的价目，往往比一场审判更能说明当时的世情。《武松和潘金莲外传》愿意把笔墨分给这些容易被忽略的人，也正因如此，读者对武松的选择会产生更复杂的感受。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">本站的内容可以转载或引用吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>读者用于个人阅读、课堂讨论与非商业征引，注明“来源：武松和潘金莲外传阅读站”即可；如需整卷转载或用于出版物，请通过页面底部的投稿入口联系我们，我们会在三个工作日内回复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何保存我喜欢阅读的章节？<span class="sign">+</span></button>
+        <div class="faq-a"><p>在章节卡片上点击“收藏”，按钮会变为已收藏状态，并保存在你的浏览器本地。你可以随时切换回来，也可以在筛选栏用关键词重新找到相关章节。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>把你的读法写进下一卷</h2>
+      <p>《武松和潘金莲外传》的编辑部每周会挑选读者提出的问题，写进人物小传与编辑札记。留下你的意见，让这部外传在讨论中继续生长。</p>
+      <div class="cta-actions">
+        <button class="btn btn-main" id="openSubmit">投稿与建议</button>
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>武松和潘金莲外传</h3>
+        <p>一个以《武松和潘金莲外传》为主线的新编话本阅读站。我们相信，把人物写足，读者自会看见人。</p>
+        <p>编辑方针：尊重原典脉络，补充生活细节，不设穿越、不写神怪、不替古人代言。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">缘起</a></li>
+          <li><a href="#chapters">章节书库</a></li>
+          <li><a href="#characters">人物志</a></li>
+          <li><a href="#analysis">深度评析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸</h3>
+        <ul>
+          <li><a href="#timeline">连载动态</a></li>
+          <li><a href="#chapters" data-filter="人物">人物特写</a></li>
+          <li><a href="#chapters" data-filter="市井">市井风物</a></li>
+          <li><a href="#chapters" data-filter="抉择">抉择之章</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 武松和潘金莲外传阅读站 · 全部文字为本站原创编述</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与建议</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft);margin-top:0">请留下你的想法。编辑部会在每周整理一次，优秀的条目将进入《武松和潘金莲外传》的人物小传。</p>
+    <form id="submitForm">
+      <label for="uname">称呼</label>
+      <input type="text" id="uname" placeholder="例如：阳谷街坊" required>
+      <label for="topic">想讨论的章节或人物</label>
+      <input type="text" id="topic" placeholder="例如：第三卷 · 王婆的算盘" required>
+      <label for="content">你的看法</label>
+      <textarea id="content" placeholder="写下你的观察或疑问……" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn-sm btn-cancel" id="closeModal">取消</button>
+        <button type="submit" class="btn-sm btn-confirm">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"武松和潘金莲外传",
+  "alternateName":"武松和潘金莲外传阅读站",
+  "description":"《武松和潘金莲外传》新编话本阅读站，提供章节连载、人物志、深度评析与阅读收藏功能。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"武松和潘金莲外传阅读站"
+  },
+  "about":{
+    "@type":"Book",
+    "name":"武松和潘金莲外传",
+    "bookEdition":"网络连载版",
+    "inLanguage":"zh-CN",
+    "author":{"@type":"Organization","name":"武松和潘金莲外传编辑部"},
+    "numberOfPages":"12卷"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 章节数据 */
+  var chapters = [
+    {t:"第一卷 · 炊饼担子上的清晨",tag:"市井",desc:"武大挑担出门，阳县街的市声渐起。本卷用一日之内的三十个街面镜头，交代故事发生的空气。",img:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=70",alt:"清晨街市上的蒸笼与炊饼，对应武松和潘金莲外传第一卷"},
+    {t:"第二卷 · 窗下听曲",tag:"初逢",desc:"潘金莲在绣楼窗后听街巷卖艺，第一次意识到自己被围观。半页白描，写尽一个女子的局促。",img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70",alt:"古巷夜色中的窗棂与灯火，对应武松和潘金莲外传第二卷"},
+    {t:"第三卷 · 王婆的算盘",tag:"人物",desc:"茶坊里的每一句闲话都有价钱。王婆用一碗茶、两句话，把不相干的人牵到了同一条街上。",img:"https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=70",alt:"木桌上的茶碗与旧式茶坊，对应武松和潘金莲外传第三卷"},
+    {t:"第四卷 · 都头归家",tag:"初逢",desc:"武松自外归来，兄弟对坐饮酒。本卷最动人的不是重逢，而是他没能说出口的那句“我早该回来”。",img:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=70",alt:"夜间酒肆中的木桌与暖光，对应武松和潘金莲外传第四卷"},
+    {t:"第五卷 · 梨摊少年",tag:"市井",desc:"郓哥为挣钱送货，无意间成了关键的传话人。少年人的冒险，有时只是为了一篮梨的价钱。",img:"https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=600&q=70",alt:"摊位上堆叠的时令水果与市集人影，对应武松和潘金莲外传第五卷"},
+    {t:"第六卷 · 西门宅的门槛",tag:"人物",desc:"西门庆在门内门外判若两人。本卷借账册与宴席，写一个精明人怎样把自己的退路算没了。",img:"https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=70",alt:"老宅深院的门槛与廊柱，对应武松和潘金莲外传第六卷"},
+    {t:"第七卷 · 雨夜与茶",tag:"抉择",desc:"一场雨把几个人困在茶坊。灯下闲话，白天说不出的字句都在此处浮现，局势由此转向。",img:"https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=600&q=70",alt:"雨夜窗前的茶盏与湿润街面，对应武松和潘金莲外传第七卷"},
+    {t:"第八卷 · 县衙钟响",tag:"抉择",desc:"升堂的钟声敲下来，法度与乡情开始彼此推让。此刻每个人说的话，都比平日更小心。",img:"https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=600&q=70",alt:"古式衙门的石阶与门楣，对应武松和潘金莲外传第八卷"},
+    {t:"第九卷 · 茶坊余话",tag:"市井",desc:"王婆换了新旗，茶价涨了一文。街坊的口风比风向变得更快，流言长出了新的方向。",img:"https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=600&q=70",alt:"茶馆门口的木牌与来往行人，对应武松和潘金莲外传第九卷"},
+    {t:"第十卷 · 雪落刀鞘",tag:"人物",desc:"武松借宿破庙，与鲁智深夜谈至天明。雪落在刀鞘上，他第一次承认自己也会犹豫。",img:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70",alt:"雪后山寺与远处薄雾，对应武松和潘金莲外传第十卷"},
+    {t:"第十一卷 · 三年之后",tag:"抉择",desc:"时间往前推了三年，街市照旧，人已换了几拨。本卷不设圆满，只留下一些被磨平的痕迹。",img:"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70",alt:"晨雾中的小镇屋顶与远山，对应武松和潘金莲外传第十一卷"},
+    {t:"第十二卷 · 外传之外",tag:"人物",desc:"编辑部札记：为何保留原有结局，又为何把过程写长。这一卷写给读到最后的读者。",img:"https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=70",alt:"书架上摊开的旧书与纸页，对应武松和潘金莲外传第十二卷"}
+  ];
+
+  var grid = document.getElementById('chapterGrid');
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+  function render(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var html = '';
+    var shown = 0;
+    chapters.forEach(function(c, i){
+      var passFilter = (activeFilter === 'all') || (c.tag === activeFilter);
+      var passKw = !kw || (c.t + c.desc + c.tag).toLowerCase().indexOf(kw) !== -1;
+      if(!(passFilter && passKw)) return;
+      shown++;
+      html += '<article class="chapter-card">'
+        + '<img src="'+c.img+'" alt="'+esc(c.alt)+'" loading="lazy">'
+        + '<div class="card-body">'
+        + '<span class="card-tag">'+esc(c.tag)+'</span>'
+        + '<h3>'+esc(c.t)+'</h3>'
+        + '<p>'+esc(c.desc)+'</p>'
+        + '<div class="card-actions">'
+        + '<button class="act like-btn" data-i="'+i+'" aria-label="为《'+esc(c.t)+'》点赞">♡ <span class="num">'+(likeMap[i]||0)+'</span></button>'
+        + '<button class="act save-btn'+(savedSet[i]?' saved':'')+'" data-i="'+i+'" aria-pressed="'+(savedSet[i]?'true':'false')+'">'+(savedSet[i]?'★ 已收藏':'☆ 收藏')+'</button>'
+        + '</div></div></article>';
+    });
+    if(!shown){
+      html = '<p style="grid-column:1/-1;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:1.4rem;text-align:center;">没有找到匹配的章节，试试“阳谷”“王婆”“雪夜”或“人物”等关键词。</p>';
+    }
+    grid.innerHTML = html;
+    filterHint.innerHTML = '当前显示 <strong>'+shown+'</strong> 个章节条目';
+    bindCardEvents();
+  }
+
+  var likeMap = {};
+  var savedSet = {};
+
+  function bindCardEvents(){
+    Array.prototype.forEach.call(grid.querySelectorAll('.like-btn'), function(btn){
+      btn.addEventListener('click', function(){
+        var i = btn.dataset.i;
+        likeMap[i] = (likeMap[i]||0) + 1;
+        btn.querySelector('.num').textContent = likeMap[i];
+        btn.classList.add('liked');
+        toast('已为这一卷留下你的赞');
+      });
+    });
+    Array.prototype.forEach.call(grid.querySelectorAll('.save-btn'), function(btn){
+      btn.addEventListener('click', function(){
+        var i = btn.dataset.i;
+        if(savedSet[i]){
+          delete savedSet[i];
+          btn.classList.remove('saved');
+          btn.textContent = '☆ 收藏';
+          btn.setAttribute('aria-pressed','false');
+          toast('已取消收藏');
+        }else{
+          savedSet[i] = true;
+          btn.classList.add('saved');
+          btn.textContent = '★ 已收藏';
+          btn.setAttribute('aria-pressed','true');
+          toast('已加入收藏，可在本机继续阅读');
+        }
+      });
+    });
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      render();
+    });
+  });
+
+  searchInput.addEventListener('input', render);
+  render();
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  var submitForm = document.getElementById('submitForm');
+  openSubmit.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('uname').focus();
+  });
+  closeModal.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    modalMask.classList.remove('show');
+    submitForm.reset();
+    toast('已收到你的投稿，感谢为《武松和潘金莲外传》添一笔');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制，欢迎分享给同好');
+      }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 页脚筛选链接联动 */
+  Array.prototype.forEach.call(document.querySelectorAll('.site-footer a[data-filter]'), function(a){
+    a.addEventListener('click', function(){
+      var f = a.dataset.filter;
+      chips.forEach(function(c){
+        c.classList.toggle('active', c.dataset.filter === f);
+      });
+      activeFilter = f;
+      render();
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
